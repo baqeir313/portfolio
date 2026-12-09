@@ -21,8 +21,53 @@
       "accentRgb": "0, 110, 255",
       "projects": [
         {
-          "id": "proj-1795518214250",
+          "id": "proj-1796833817688",
           "order": 1,
+          "fileName": "project_11",
+          "title": "فتح باب التسجيل لفريق الإعلام",
+          "category": "بوست سوشيال",
+          "aspectRatio": "auto",
+          "naturalRatio": "1344/1800",
+          "fitMode": "contain",
+          "isLogo": false,
+          "tags": [],
+          "description": "",
+          "metrics": [
+            {
+              "val": "2",
+              "lbl": "عدد الشرائح"
+            },
+            {
+              "val": "2026",
+              "lbl": "السنة"
+            }
+          ],
+          "slides": [
+            {
+              "id": "s-1796833808157_q8jt",
+              "order": 1,
+              "fileName": "صورة-1.png",
+              "caption": "صورة 1",
+              "thumbUrl": "assets/thumbs/img_1796833808157_q8jt.webp",
+              "fullUrl": "assets/full/img_1796833808157_q8jt.webp",
+              "w": 1344,
+              "h": 1800
+            },
+            {
+              "id": "s-1796833808553_0ay0",
+              "order": 2,
+              "fileName": "صورة-2.png",
+              "caption": "صورة 2",
+              "thumbUrl": "assets/thumbs/img_1796833808553_0ay0.webp",
+              "fullUrl": "assets/full/img_1796833808553_0ay0.webp",
+              "w": 1440,
+              "h": 1800
+            }
+          ]
+        },
+        {
+          "id": "proj-1795518214250",
+          "order": 2,
           "fileName": "project_04",
           "title": "حملة «فتح التقديم الرسمي عبر تطبيق قدّم»",
           "category": "",
@@ -67,7 +112,7 @@
         },
         {
           "id": "proj-1795516697344",
-          "order": 2,
+          "order": 3,
           "fileName": "project_02",
           "title": "كاروسيل «شلون تسجل بكلية التميز؟»",
           "category": "",
@@ -147,7 +192,7 @@
         },
         {
           "id": "proj-1795542437991",
-          "order": 3,
+          "order": 4,
           "fileName": "project_09",
           "title": "بوستر ورشة «التسويق الوظيفي من الصفر»",
           "category": "",
@@ -182,7 +227,7 @@
         },
         {
           "id": "proj-1795542386951",
-          "order": 4,
+          "order": 5,
           "fileName": "project_08",
           "title": "بوست تهنئة «عيد الغدير الأغر»",
           "category": "",
@@ -217,7 +262,7 @@
         },
         {
           "id": "proj-1795516583264",
-          "order": 5,
+          "order": 6,
           "fileName": "project_01",
           "title": "بوست «افتتاح نادي الروبوتات»",
           "category": "",
@@ -249,7 +294,7 @@
         },
         {
           "id": "proj-1795539034870",
-          "order": 6,
+          "order": 7,
           "fileName": "project_05",
           "title": "حملة «فتح التسجيل وشروط الاختبار الوطني»",
           "category": "",
@@ -294,7 +339,7 @@
         },
         {
           "id": "proj-1795516836818",
-          "order": 7,
+          "order": 8,
           "fileName": "project_03",
           "title": "كاروسيل «شنو تكدر تسوي بكلية التميز؟»",
           "category": "",
@@ -430,7 +475,7 @@
         },
         {
           "id": "proj-1795539376455",
-          "order": 8,
+          "order": 9,
           "fileName": "project_07",
           "title": "بوستر «بطولة كرة القدم»",
           "category": "بوستر",
@@ -475,7 +520,7 @@
         },
         {
           "id": "proj-1795539693649",
-          "order": 9,
+          "order": 10,
           "fileName": "project_07",
           "title": "اليوم المفتوح",
           "category": "",
@@ -520,7 +565,7 @@
         },
         {
           "id": "proj-1795542480472",
-          "order": 10,
+          "order": 11,
           "fileName": "project_10",
           "title": "غلاف كاروسيل «متاهة سوق العمل»",
           "category": "",
